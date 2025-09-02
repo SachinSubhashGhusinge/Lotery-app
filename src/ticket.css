@@ -1,0 +1,6 @@
+.ticket{
+    border: 3px solid rgb(12, 239, 255);
+    border-radius: 25px;
+    width: 300px;
+    margin-bottom: 15px;
+}
